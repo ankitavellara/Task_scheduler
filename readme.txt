@@ -1,11 +1,11 @@
--- TASK SCHEDULER --
+TASK SCHEDULER
 
 There are 4 files included in the folder:
 
 task         (C Header Source File)
 main         (C Source File)
 task_bst     (C Source File)
-task_extra   (C Source File) - This is the file containing the code of the extra functionalities given to us.
+task_extra   (C Source File) -- This is the file containing the code of the extra functionalities given to us.
 
 - Open Command Prompt and navigate to the directory of the folder where these 4 files are saved.
 
